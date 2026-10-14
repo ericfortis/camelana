@@ -24,6 +24,8 @@ Tweak chars that don't look good in code. e.g., 0, 1, brackets, slashes, ?, :
 
 e.g., scale up the `?` `:` chars, and add some padding to chars that look crowded.
 
+Ensure the edited numbers keep the same width so they tabularize. 
+
 
 ## 4. Draw ligature glyphs
 This is just injecting the new glyphs (not registering them). 
