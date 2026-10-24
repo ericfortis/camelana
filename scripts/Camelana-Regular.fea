@@ -37,13 +37,22 @@ lookup camelanaLigs0 {
     sub \hyphen \greater  by \hyphen_greater.liga;
     sub \colon \equal  by \colon_equal.liga;
 
+
     sub \space \slash \space  by \slash.liga;
+    sub \space \slash by \space_slash.liga;
+
     sub \space \asterisk \space  by \asterisk.liga;
+    sub \space \asterisk by \space_asterisk.liga;
+
     sub \space \asterisk \asterisk \space  by \asterisk_asterisk.liga;
 
     # for VSCode
     sub \uni00A0 \slash \uni00A0  by \slash.liga;
+    sub \uni00A0 \slash by \space_slash.liga;
+
     sub \uni00A0 \asterisk \uni00A0  by \asterisk.liga;
+    sub \uni00A0 \asterisk by \space_asterisk.liga;
+
     sub \uni00A0 \asterisk \asterisk \uni00A0  by \asterisk_asterisk.liga;
 
 } camelanaLigs0;
