@@ -1,9 +1,22 @@
 # Camelana (2026 Version)
-Camelana is a proportional coding font.
+Camelana is a proportional coding typeface. It's optimized for readability and legibility.
 
-Here‘s a side-by-side with one of the most legible monospace typeface.
-The IDE on the picture uses [Tabular Eye](https://github.com/ericfortis/tabular-eye),
-which renders code in columns without adding whitespace.
+## Legibility vs. Readability
+- _Legibility_ is the ease with which a reader can decode symbols. For example, 
+distinguishable glyphs for similar characters such as `1 | I l`. [wiki](https://en.wikipedia.org/wiki/Legibility)
+- _Readability_ is the ease with which a reader can understand a written text. For example,
+spacing, contrast, and line length. [wiki](https://en.wikipedia.org/wiki/Readability)
+
+For instance, these two lines are legible but the second one is more readable.
+
+RETRYREQUESTRESPONSE 
+
+retry, request, response
+
+## Demo
+Here‘s a side-by-side against one of the most legible monospace typeface.
+On the picture, the IDE uses [Tabular Eye](https://github.com/ericfortis/tabular-eye)
+for rendering code in columns without adding whitespace.
 
 ![](docs/camelana-vs-jetbrains-mono.png)
 
@@ -46,7 +59,7 @@ The [docs/](/docs) folder explains how it was done.
 <img src="docs/verdana-camel-vs-jetbrains-mono.jpeg" style="width:560px" />
 
 
-### Motivation
+## Motivation
 The code snippet above was the motivation behind the camelization kerning. 
 The day I wrote that code I was tired enough to notice that I had to make 
 an extra effort to read those camelCase names. So I tried all the fonts I 

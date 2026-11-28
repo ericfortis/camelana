@@ -80,17 +80,13 @@ table GDEF {
 
 
 # Contextual Alternates. Replaces uppercases when preceded by a lowercase.
-# They are here again, because in python we just replace all features.
-# On the other hand, FontForge has a "merge feature" action, so there it's not
-# needed because the file already has them.
-
 lookup camelanaCaps0 {
   lookupflag 0;
     sub [\a \b \c \d \e \f \g \h \i \j \k \l \m \n \o \p \q \r \s \t \u \v \w \x \y \z ]
         [\A \B \C \D \E \F \G \H \I \J \K \L \M \N \O \P \Q \R \S \T \U \V \W \X \Y \Z ]'
        by
-       [\A.lpad \B.lpad \C.lpad \D.lpad \E.lpad \F.lpad \G.lpad \H.lpad \I.lpad \J.lpad \K.lpad \L.lpad \M.lpad \N.lpad \O.lpad
-	      \P.lpad \Q.lpad \R.lpad \S.lpad \T.lpad \U.lpad \V.lpad \W.lpad \X.lpad \Y.lpad \Z.lpad ];
+       [\A.lpad \B.lpad \C.lpad \D.lpad \E.lpad \F.lpad \G.lpad \H.lpad \I.lpad \J.lpad \K.lpad \L.lpad \M.lpad 
+        \N.lpad \O.lpad \P.lpad \Q.lpad \R.lpad \S.lpad \T.lpad \U.lpad \V.lpad \W.lpad \X.lpad \Y.lpad \Z.lpad ];
 } camelanaCaps0;
 
 
